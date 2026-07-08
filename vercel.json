@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/fee-check",
+      "schedule": "30 4 1 * *"
+    }
+  ]
+}
